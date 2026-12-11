@@ -14,6 +14,8 @@ https://api.aicredits.in/v1
 |---|---|
 | [community](https://github.com/AiCredits-in/community) | Report bugs, request models and features, ask questions and share ideas. |
 | [cookbook](https://github.com/AiCredits-in/cookbook) | Runnable examples for building with AICredits. |
+| [cli](https://github.com/AiCredits-in/cli) | `npx aicredits init` sets up Claude Code, Codex CLI and OpenCode. |
+| [n8n-nodes-aicredits](https://github.com/AiCredits-in/n8n-nodes-aicredits) | AICredits nodes for n8n. |
 
 The AICredits platform itself is not open source. These repositories are for the community around it.
 
@@ -21,6 +23,8 @@ The AICredits platform itself is not open source. These repositories are for the
 
 - Website: [aicredits.in](https://aicredits.in)
 - Docs: [aicredits.in/docs](https://aicredits.in/docs)
+- Models: [aicredits.in/models](https://aicredits.in/models)
+- Status: [aicredits.in/status](https://aicredits.in/status)
 - Discord: [join the community](https://discord.gg/gbxArYvqb7)
 - Support: [support@aicredits.in](mailto:support@aicredits.in)
 
